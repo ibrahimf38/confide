@@ -28,3 +28,4 @@ html{scroll-behavior:smooth}.nav{position:relative;z-index:10}.brand{display:inl
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 @media(min-width:721px){.nav-menu{display:flex}.nav-menu:not([open])>.navlinks{display:flex}.nav-menu>summary{display:none}}
 @media(min-width:721px){.nav-menu{display:flex;flex:1;min-width:0;justify-content:flex-end}.nav-menu:not([open])>.navlinks{display:flex;width:max-content;justify-content:flex-end}}
+@media(min-width:721px){.nav-menu{justify-content:flex-start}}
